@@ -1,7 +1,8 @@
-﻿using System;
+﻿using tyuiu.cources.programming.interfaces.Sprint1;
+using System;
 namespace Tyuiu.ZhuravlevMV.Sprint1.Task7.V6.Lib
 {
-    public class DataService
+    public class DataService : ISprint1Task7V6
     {
         public double Calculate(double x, double y)
         {
@@ -9,3 +10,4 @@ namespace Tyuiu.ZhuravlevMV.Sprint1.Task7.V6.Lib
         }
     }
 }
+

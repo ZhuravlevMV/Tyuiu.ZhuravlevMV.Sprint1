@@ -1,8 +1,9 @@
-﻿using System;
+﻿using tyuiu.cources.programming.interfaces.Sprint1;
+using System;
 using System.Linq;
 namespace Tyuiu.ZhuravlevMV.Sprint1.Task6.V9.Lib
 {
-    public class DataService
+    public class DataService : ISprint1Task6V9
     {
         public string MoveLetterToStart(string value)
         {
@@ -19,3 +20,4 @@ namespace Tyuiu.ZhuravlevMV.Sprint1.Task6.V9.Lib
         }
     }
 }
+

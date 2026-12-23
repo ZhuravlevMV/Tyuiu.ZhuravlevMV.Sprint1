@@ -1,7 +1,8 @@
-﻿using System;
+﻿using tyuiu.cources.programming.interfaces.Sprint1;
+using System;
 namespace Tyuiu.ZhuravlevMV.Sprint1.Task3.V8.Lib
 {
-    public class DataService
+    public class DataService : ISprint1Task3V8
     {
         public double IncomeAmount(double startAmount, double percent, double timeDays)
         {
@@ -9,3 +10,4 @@ namespace Tyuiu.ZhuravlevMV.Sprint1.Task3.V8.Lib
         }
     }
 }
+
