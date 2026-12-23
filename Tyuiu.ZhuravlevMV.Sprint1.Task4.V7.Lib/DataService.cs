@@ -1,0 +1,11 @@
+﻿using System;
+namespace Tyuiu.ZhuravlevMV.Sprint1.Task4.V7.Lib
+{
+    public class DataService
+    {
+        public double Calculate(double x, double y)
+        {
+            return Math.Round((1 + Math.Sqrt(x * y)) / Math.Pow(x - 3 * y, 2), 3);
+        }
+    }
+}

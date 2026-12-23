@@ -1,0 +1,42 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task0.V26.Lib/Tyuiu.ZhuravlevMV.Sprint1.Task0.V26.Lib.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task0.V26.Test/Tyuiu.ZhuravlevMV.Sprint1.Task0.V26.Test.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task0.V26/Tyuiu.ZhuravlevMV.Sprint1.Task0.V26.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task1.V3.Lib/Tyuiu.ZhuravlevMV.Sprint1.Task1.V3.Lib.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task1.V3.Test/Tyuiu.ZhuravlevMV.Sprint1.Task1.V3.Test.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task1.V3/Tyuiu.ZhuravlevMV.Sprint1.Task1.V3.csproj" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task2.V4.Lib/Tyuiu.ZhuravlevMV.Sprint1.Task2.V4.Lib.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task2.V4.Test/Tyuiu.ZhuravlevMV.Sprint1.Task2.V4.Test.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task2.V4/Tyuiu.ZhuravlevMV.Sprint1.Task2.V4.csproj" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task3.V8.Lib/Tyuiu.ZhuravlevMV.Sprint1.Task3.V8.Lib.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task3.V8.Test/Tyuiu.ZhuravlevMV.Sprint1.Task3.V8.Test.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task3.V8/Tyuiu.ZhuravlevMV.Sprint1.Task3.V8.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task4.V7.Lib/Tyuiu.ZhuravlevMV.Sprint1.Task4.V7.Lib.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task4.V7.Test/Tyuiu.ZhuravlevMV.Sprint1.Task4.V7.Test.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task4.V7/Tyuiu.ZhuravlevMV.Sprint1.Task4.V7.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task5.V5.Lib/Tyuiu.ZhuravlevMV.Sprint1.Task5.V5.Lib.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task5.V5.Test/Tyuiu.ZhuravlevMV.Sprint1.Task5.V5.Test.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task5.V5/Tyuiu.ZhuravlevMV.Sprint1.Task5.V5.csproj" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task6.V9.Lib/Tyuiu.ZhuravlevMV.Sprint1.Task6.V9.Lib.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task6.V9.Test/Tyuiu.ZhuravlevMV.Sprint1.Task6.V9.Test.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task6.V9/Tyuiu.ZhuravlevMV.Sprint1.Task6.V9.csproj" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task7.V6.Lib/Tyuiu.ZhuravlevMV.Sprint1.Task7.V6.Lib.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task7.V6.Test/Tyuiu.ZhuravlevMV.Sprint1.Task7.V6.Test.csproj" />
+    <Project Path="Tyuiu.ZhuravlevMV.Sprint1.Task7.V6/Tyuiu.ZhuravlevMV.Sprint1.Task7.V6.csproj" />
+  </Folder>
+</Solution>
